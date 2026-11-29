@@ -1,0 +1,54 @@
+{%extends "layout.html"%}
+
+{% block content %}
+<h2>Add Student</h2>
+<form action="/add_student/" method="post">
+
+    <div class="row mt-4">
+
+        <div class="col-md-6">
+            <label class="form-label">First Name:</label>
+            <input type="text" class="form-control" name="fname" required>
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Last Name:</label>
+            <input type="text" class="form-control" name="lname" required>
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-md-4">
+            <label class="form-label">Gender:</label>
+            <select class="form-control" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Mobile Number:</label>
+            <input type="number" class="form-control" name="mobile" required>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Course Name:</label>
+            <input type="text" class="form-control" name="course" required>
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-md-12">
+            <label class="form-label">Email:</label>
+            <input type="email" class="form-control" name="email" required>
+        </div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-md-12">
+            <button type="submit" class="btn btn-primary mt-4">Add Student</button>
+        </div>
+    </div>
+</form>
+{% endblock %}

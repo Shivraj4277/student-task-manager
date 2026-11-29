@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<h2>Mark Attendance</h2>
+<form method="post">
+
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <label class="form-label">Student:</label>
+            <select class="form-control" name="student_id" required>
+                <option value="">Select Student</option>
+                {% for student in students %}
+                <option value="{{ student.student_id }}">{{ student.first_name }} {{ student.last_name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Attendance Date:</label>
+            <input type="date" class="form-control" name="attendance_date" required>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Attendance Status:</label>
+            <select class="form-control" name="attendance_status" required>
+                <option value="Present">Present</option>
+                <option value="Absent">Absent</option>
+                <option value="Leave">Leave</option>
+            </select>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <div class="col-md-12">
+            <label class="form-label">Remarks:</label>
+            <textarea class="form-control" name="remarks" rows="3"></textarea>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-4">Mark Attendance</button>
+</form>
+{% endblock %}

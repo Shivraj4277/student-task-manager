@@ -1,0 +1,58 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+
+<h2>Dashboard</h2>
+
+<div class=" row mt-4">
+    <!-- Card 1: Total Students -->
+    <div class="col-md-3">
+        <div class="card text-white bg-primary ">
+            <div class="card-body">
+                <h5>Total Students</h5>
+                <h2>{{ total_students }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2: Total Courses -->
+    <div class="col-md-3">
+        <div class="card text-white bg-success">
+            <div class="card-body">
+                <h5>Total Assignment</h5>
+                <h2>{{ total_assigned_tasks }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3: Total Tasks -->
+    <div class="col-md-3">
+        <div class="card text-white bg-warning">
+            <div class="card-body">
+                <h5>Total Tasks</h5>
+                <h2>{{ total_tasks }}</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 4: Total Attendance Records -->
+    <div class="col-md-3">
+        <div class="card text-white bg-danger">
+            <div class="card-body">
+                <h5>Total Attendance Records</h5>
+                <h2>{{ total_attendance_records }}</h2>
+            </div>
+        </div>
+    </div>
+    <div class="mt-5">
+        <div class="card">
+            <div class="card-body">
+                <h4>Student Task Manager</h4>
+                <p>
+                    Flask - MySQL Backend Application
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
